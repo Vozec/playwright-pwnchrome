@@ -61,6 +61,10 @@ And enable the servers in `~/.claude/settings.json`:
 }
 ```
 
+## Demo
+
+![img](./.github/image.png)
+
 ## Usage
 
 **1. Start Burp Suite** (listener on `localhost:8080`)
@@ -99,3 +103,4 @@ playwright-pwnfox/
 Burp Suite uses HTTP/2 for upstream connections. Chrome sends HTTP/1 headers (`Connection: keep-alive`, etc.) that are forbidden in H2 and cause 502s when forwarded as-is. mitmproxy sits in between and strips those headers before forwarding.
 
 Also needed in Burp: **Settings → Network → HTTP → enable HTTP/2**.
+
